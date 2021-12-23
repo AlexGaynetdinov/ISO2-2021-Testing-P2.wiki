@@ -14,7 +14,7 @@ Test values and techniques used to obtain the values:
 Test cases generated from the test values:
 
 Age:
-![age values](https://i.ibb.co/1ry9fvq/Screenshot-2021-12-23-213023.png)
+![age values](https://i.ibb.co/P4QnrSG/Screenshot-2021-12-23-220707.png)
 
 Ill_suspected: this variable is the first one to be considered, if the value is true the rest of the variables don’t need to be checked
 
